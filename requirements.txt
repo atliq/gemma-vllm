@@ -1,0 +1,8 @@
+# Core demo dependencies.
+# On a WSL2 / CUDA box, install torch/vllm matching your CUDA build first
+# (see the vLLM install docs) — the pins below are what this demo was built against.
+torch>=2.5
+transformers>=4.45
+vllm>=0.24
+gradio>=5.0
+matplotlib>=3.8
